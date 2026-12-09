@@ -1,0 +1,40 @@
+**Stacked groups**
+One group per timeslot, the highest item levels only. Each player is in only one group.
+Night 2 is to the right of night 1.
+Each group is 2 tanks, 2 healers, and 6 DPS. Tanks and healers can play DPS. Tentative signups are left out.
+
+**Early. Average 60.2**
+```
+NIGHT 1                                     NIGHT 2
+Role    Player             Class    ilvl    Role    Player             Class    ilvl
+------  -----------------  -------  ----    ------  -----------------  -------  ----
+Tank    Recon (Sev)        Paladin  60.5    Tank    Recon (Sev)        Paladin  60.5
+Tank    Fujiwara           Warrior  59.1    Tank    Fujiwara           Warrior  59.1
+Healer  Lightwaves         Paladin  60.9    Healer  Lightwaves         Paladin  60.9
+Healer  Voxfini            Paladin  60.8    Healer  Voxfini            Paladin  60.8
+DPS     Skrip1NA           Shaman   61.5    DPS     Skrip1NA           Shaman   61.5
+DPS     Gajj               Priest   61.1    DPS     Gajj               Priest   61.1
+DPS     Zaiv               Warrior  60.2    DPS     Zaiv               Warrior  60.2
+DPS     Phil (Vilyarquen)  Warrior  59.9    DPS     Phil (Vilyarquen)  Warrior  59.9
+DPS     Rudius             Paladin  59.5    DPS     Rudius             Paladin  59.5
+DPS     Henryhiggins       Rogue    58.8    DPS     Henryhiggins       Rogue    58.8
+```
+Same 10 both nights. Henryhiggins is in instead of Infernalz, who stays on the late group.
+
+**Late. Average 59.9**
+```
+NIGHT 1                                      NIGHT 2
+Role    Player              Class    ilvl    Role    Player              Class    ilvl
+------  ------------------  -------  ----    ------  ------------------  -------  ----
+Tank    Raika               Warrior  60.5    Tank    Raika               Warrior  60.5
+Tank    Tyliam Threapwood   Warrior  59.8    Tank    Tyliam Threapwood   Warrior  59.8
+Healer  Cabilis East        Priest   61.9    Healer  Cabilis East        Priest   61.9
+Healer  Luddite Embergrace  Priest   59.2    Healer  Luddite Embergrace  Priest   59.2
+DPS     Vergolas            Hunter   60.9    DPS     Vergolas            Hunter   60.9
+DPS     Lynara              Shaman   60.7    DPS     Lynara              Shaman   60.7
+DPS     Grumpy              Warlock  59.4    DPS     Grumpy              Warlock  59.4
+DPS     Infernalz           Warlock  59.2    DPS     Infernalz           Warlock  59.2
+DPS     Wizzex              Shaman   59.1    DPS     Wizzex              Shaman   59.1
+DPS     Radha               Warrior  58.4    DPS     Radha               Warrior  58.4
+```
+Same 10 both nights. Wizzex signed as a healer and plays DPS. Radha signed as a tank and plays DPS.

@@ -1,0 +1,1315 @@
+{
+  "date": "09-12-2026",
+  "signUps": [
+    {
+      "cClassName": "Ranged",
+      "className": "Ranged",
+      "cSpecName": "Frost",
+      "specEmoteId": "637564231469891594",
+      "userId": "361792633456295937",
+      "cRoleName": "Dps",
+      "entryTime": 1796581931,
+      "specName": "Frost",
+      "name": "VanillaPudden",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390571043,
+      "position": 7,
+      "classEmoteId": "592446395596931072",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Ranged",
+      "className": "Ranged",
+      "cSpecName": "Affliction",
+      "specEmoteId": "637564406984867861",
+      "userId": "395701876617641985",
+      "cRoleName": "Dps",
+      "entryTime": 1796679795,
+      "specName": "Affliction",
+      "name": "Infernalz",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390774114,
+      "position": 26,
+      "classEmoteId": "592446395596931072",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Ranged",
+      "className": "Ranged",
+      "cSpecName": "Affliction",
+      "specEmoteId": "637564406984867861",
+      "userId": "236625813259288576",
+      "cRoleName": "Dps",
+      "entryTime": 1796574045,
+      "specName": "Affliction",
+      "name": "Grumpy",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390550751,
+      "position": 6,
+      "classEmoteId": "592446395596931072",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Melee",
+      "className": "Melee",
+      "cSpecName": "Retribution",
+      "specEmoteId": "637564297953673216",
+      "userId": "203604978898698250",
+      "cRoleName": "Dps",
+      "entryTime": 1796572836,
+      "specName": "Retribution",
+      "name": "Dyzz[Moist Pillows]",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390548077,
+      "position": 3,
+      "classEmoteId": "734439523328720913",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Tank",
+      "className": "Tank",
+      "cSpecName": "Protection",
+      "specEmoteId": "637564444834136065",
+      "userId": "138681403477983232",
+      "cRoleName": "Tanks",
+      "entryTime": 1796589681,
+      "specName": "Protection",
+      "name": "Zundak Prowltusk",
+      "roleName": "Tanks",
+      "roleEmoteId": "598989638098747403",
+      "id": 390593459,
+      "position": 16,
+      "classEmoteId": "878310168289505301",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Ranged",
+      "className": "Ranged",
+      "cSpecName": "Marksmanship",
+      "specEmoteId": "1563746687288082544",
+      "userId": "591080520859910157",
+      "cRoleName": "Dps",
+      "entryTime": 1796571973,
+      "specName": "Marksmanship",
+      "name": "Stroodle <Echoes of Time>",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390546148,
+      "position": 1,
+      "classEmoteId": "592446395596931072",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Healer",
+      "className": "Healer",
+      "cSpecName": "Restoration",
+      "specEmoteId": "637564172007112723",
+      "userId": "194778708702134272",
+      "cRoleName": "Healers",
+      "entryTime": 1796572900,
+      "specName": "Restoration",
+      "name": "lavache folle",
+      "roleName": "Healers",
+      "roleEmoteId": "592438128057253898",
+      "id": 390548231,
+      "position": 5,
+      "classEmoteId": "898011741735235645",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Absence",
+      "entryTime": 1796669191,
+      "name": "Kain Blightborn",
+      "className": "Absence",
+      "id": 390741006,
+      "position": 24,
+      "classEmoteId": "1551910028926124052",
+      "userId": "117118090118037507",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Tank",
+      "className": "Tank",
+      "cSpecName": "Protection",
+      "specEmoteId": "637564444834136065",
+      "userId": "103666570970034176",
+      "cRoleName": "Tanks",
+      "entryTime": 1796584764,
+      "specName": "Protection",
+      "name": "Dr.Bash",
+      "roleName": "Tanks",
+      "roleEmoteId": "598989638098747403",
+      "id": 390579152,
+      "position": 9,
+      "classEmoteId": "878310168289505301",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Tank",
+      "className": "Tank",
+      "cSpecName": "Protection",
+      "specEmoteId": "637564444834136065",
+      "userId": "164214061125337090",
+      "cRoleName": "Tanks",
+      "entryTime": 1796590957,
+      "specName": "Protection",
+      "name": "Radha",
+      "roleName": "Tanks",
+      "roleEmoteId": "598989638098747403",
+      "id": 390597286,
+      "position": 17,
+      "classEmoteId": "878310168289505301",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Melee",
+      "className": "Melee",
+      "cSpecName": "Retribution",
+      "specEmoteId": "637564297953673216",
+      "userId": "1463594879669112903",
+      "cRoleName": "Dps",
+      "entryTime": 1796661300,
+      "specName": "Retribution",
+      "name": "Ploot Zi",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390717850,
+      "position": 23,
+      "classEmoteId": "734439523328720913",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Ranged",
+      "className": "Ranged",
+      "cSpecName": "Affliction",
+      "specEmoteId": "637564406984867861",
+      "userId": "167132137252716544",
+      "cRoleName": "Dps",
+      "entryTime": 1796701123,
+      "specName": "Affliction",
+      "name": "Hazard (Void Cheque)",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390813226,
+      "position": 29,
+      "classEmoteId": "592446395596931072",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Ranged",
+      "className": "Ranged",
+      "cSpecName": "Arcane",
+      "specEmoteId": "637564231545389056",
+      "userId": "166328700806103041",
+      "cRoleName": "Dps",
+      "entryTime": 1796621154,
+      "specName": "Arcane",
+      "name": "Kemplar",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390649673,
+      "position": 22,
+      "classEmoteId": "592446395596931072",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Ranged",
+      "className": "Ranged",
+      "cSpecName": "Elemental",
+      "specEmoteId": "637564379595931649",
+      "userId": "164176709665554432",
+      "cRoleName": "Dps",
+      "entryTime": 1796586192,
+      "specName": "Elemental",
+      "name": "Lynara",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390583284,
+      "position": 13,
+      "classEmoteId": "592446395596931072",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Tank",
+      "className": "Tank",
+      "cSpecName": "Protection",
+      "specEmoteId": "637564444834136065",
+      "userId": "188821934232829962",
+      "cRoleName": "Tanks",
+      "entryTime": 1796589232,
+      "specName": "Protection",
+      "name": "Tyliam Threapwood",
+      "roleName": "Tanks",
+      "roleEmoteId": "598989638098747403",
+      "id": 390592073,
+      "position": 14,
+      "classEmoteId": "878310168289505301",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Tank",
+      "className": "Tank",
+      "cSpecName": "Protection",
+      "specEmoteId": "637564444834136065",
+      "userId": "229984505253986307",
+      "cRoleName": "Tanks",
+      "entryTime": 1796585027,
+      "specName": "Protection",
+      "name": "Raika",
+      "roleName": "Tanks",
+      "roleEmoteId": "598989638098747403",
+      "id": 390579897,
+      "position": 10,
+      "classEmoteId": "878310168289505301",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Healer",
+      "className": "Healer",
+      "cSpecName": "Holy1",
+      "specEmoteId": "637564297622454272",
+      "userId": "368807274141057026",
+      "cRoleName": "Healers",
+      "entryTime": 1796684539,
+      "specName": "Holy1",
+      "name": "Luddite Embergrace",
+      "roleName": "Healers",
+      "roleEmoteId": "592438128057253898",
+      "id": 390787034,
+      "position": 27,
+      "classEmoteId": "898011741735235645",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Tentative",
+      "entryTime": 1796582676,
+      "specName": "Combat",
+      "name": "Henryhiggins",
+      "className": "Tentative",
+      "cSpecName": "Combat",
+      "specEmoteId": "637564352333086720",
+      "id": 390572980,
+      "position": 8,
+      "classEmoteId": "1551909992901378171",
+      "userId": "311706842525073408",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Healer",
+      "className": "Healer",
+      "cSpecName": "Holy1",
+      "specEmoteId": "637564297622454272",
+      "userId": "164220815800270849",
+      "cRoleName": "Healers",
+      "entryTime": 1796572846,
+      "specName": "Holy1",
+      "name": "Cabilis East",
+      "roleName": "Healers",
+      "roleEmoteId": "592438128057253898",
+      "id": 390548104,
+      "position": 4,
+      "classEmoteId": "898011741735235645",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Absence",
+      "entryTime": 1796704477,
+      "name": "Baelog",
+      "className": "Absence",
+      "id": 390817357,
+      "position": 30,
+      "classEmoteId": "1551910028926124052",
+      "userId": "152333886196547584",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Ranged",
+      "className": "Ranged",
+      "cSpecName": "Beastmastery",
+      "specEmoteId": "1563746599866335233",
+      "userId": "296079404231163905",
+      "cRoleName": "Dps",
+      "entryTime": 1796589446,
+      "specName": "Beastmastery",
+      "name": "Vergolas",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390592771,
+      "position": 15,
+      "classEmoteId": "592446395596931072",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Ranged",
+      "note": "Also willing to heal if needed",
+      "className": "Ranged",
+      "cSpecName": "Shadow",
+      "specEmoteId": "637564323291725825",
+      "userId": "104000221989593088",
+      "cRoleName": "Dps",
+      "entryTime": 1796586096,
+      "specName": "Shadow",
+      "name": "Damomo",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390582992,
+      "position": 12,
+      "classEmoteId": "592446395596931072",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Melee",
+      "className": "Melee",
+      "cSpecName": "Combat",
+      "specEmoteId": "637564352333086720",
+      "userId": "341464471551606786",
+      "cRoleName": "Dps",
+      "entryTime": 1796585577,
+      "specName": "Combat",
+      "name": "Diabla (Snarls)",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390581523,
+      "position": 11,
+      "classEmoteId": "734439523328720913",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Tank",
+      "className": "Tank",
+      "cSpecName": "Protection1",
+      "specEmoteId": "637564297647489034",
+      "userId": "182676682614767616",
+      "cRoleName": "Tanks",
+      "entryTime": 1796693514,
+      "specName": "Protection1",
+      "name": "Hrodgeir",
+      "roleName": "Tanks",
+      "roleEmoteId": "598989638098747403",
+      "id": 390802931,
+      "position": 28,
+      "classEmoteId": "878310168289505301",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Ranged",
+      "className": "Ranged",
+      "cSpecName": "Affliction",
+      "specEmoteId": "637564406984867861",
+      "userId": "224179858014470146",
+      "cRoleName": "Dps",
+      "entryTime": 1796610042,
+      "specName": "Affliction",
+      "name": "Vincent S",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390636542,
+      "position": 20,
+      "classEmoteId": "592446395596931072",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Melee",
+      "className": "Melee",
+      "cSpecName": "Combat",
+      "specEmoteId": "637564352333086720",
+      "userId": "123576587042947073",
+      "cRoleName": "Dps",
+      "entryTime": 1796612154,
+      "specName": "Combat",
+      "name": "Sukemoto",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390639273,
+      "position": 21,
+      "classEmoteId": "734439523328720913",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Healer",
+      "note": "This is Zuli",
+      "className": "Healer",
+      "cSpecName": "Restoration1",
+      "specEmoteId": "637564379847458846",
+      "userId": "485183880681226291",
+      "cRoleName": "Healers",
+      "entryTime": 1796572265,
+      "specName": "Restoration1",
+      "name": "Wizzex",
+      "roleName": "Healers",
+      "roleEmoteId": "592438128057253898",
+      "id": 390546790,
+      "position": 2,
+      "classEmoteId": "898011741735235645",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Ranged",
+      "className": "Ranged",
+      "cSpecName": "Marksmanship",
+      "specEmoteId": "1563746687288082544",
+      "userId": "312773989309349890",
+      "cRoleName": "Dps",
+      "entryTime": 1796678792,
+      "specName": "Marksmanship",
+      "name": "Ashbourn",
+      "roleName": "Dps",
+      "roleEmoteId": "592440132129521664",
+      "id": 390771083,
+      "position": 25,
+      "classEmoteId": "592446395596931072",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Healer",
+      "className": "Healer",
+      "cSpecName": "Holy",
+      "specEmoteId": "637564323530539019",
+      "userId": "411744675632775169",
+      "cRoleName": "Healers",
+      "entryTime": 1796601005,
+      "specName": "Holy",
+      "name": "Riven Ashveil",
+      "roleName": "Healers",
+      "roleEmoteId": "592438128057253898",
+      "id": 390622289,
+      "position": 19,
+      "classEmoteId": "898011741735235645",
+      "status": "primary"
+    },
+    {
+      "cClassName": "Tentative",
+      "entryTime": 1796593284,
+      "specName": "Restoration",
+      "name": "Tatum Xoxo",
+      "className": "Tentative",
+      "cSpecName": "Restoration",
+      "specEmoteId": "637564172007112723",
+      "id": 390604190,
+      "position": 18,
+      "classEmoteId": "1551909992901378171",
+      "userId": "223888594815680512",
+      "status": "primary"
+    }
+  ],
+  "color": "113,54,138",
+  "classes": [
+    {
+      "specs": [
+        {
+          "roleEmoteIds": [
+            "598989638098747403"
+          ],
+          "cName": "Protection",
+          "roles": [
+            {
+              "cName": "Tanks",
+              "name": "Tanks",
+              "emoteId": "598989638098747403"
+            }
+          ],
+          "name": "Protection",
+          "roleName": "Tanks",
+          "roleEmoteId": "598989638098747403",
+          "limit": 999,
+          "emoteId": "637564444834136065",
+          "roleNames": [
+            "Tanks"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "598989638098747403"
+          ],
+          "cName": "Protection1",
+          "roles": [
+            {
+              "cName": "Tanks",
+              "name": "Tanks",
+              "emoteId": "598989638098747403"
+            }
+          ],
+          "name": "Protection1",
+          "roleName": "Tanks",
+          "roleEmoteId": "598989638098747403",
+          "limit": 999,
+          "emoteId": "637564297647489034",
+          "roleNames": [
+            "Tanks"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "598989638098747403"
+          ],
+          "cName": "Guardian",
+          "roles": [
+            {
+              "cName": "Tanks",
+              "name": "Tanks",
+              "emoteId": "598989638098747403"
+            }
+          ],
+          "name": "Guardian",
+          "roleName": "Tanks",
+          "roleEmoteId": "598989638098747403",
+          "limit": 999,
+          "emoteId": "637564171696734209",
+          "roleNames": [
+            "Tanks"
+          ]
+        }
+      ],
+      "cName": "Tank",
+      "name": "Tank",
+      "limit": 999,
+      "emoteId": "878310168289505301",
+      "type": "primary"
+    },
+    {
+      "specs": [
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Arms",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Arms",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564445031399474",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Fury",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Fury",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564445215948810",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Retribution",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Retribution",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564297953673216",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Feral",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Feral",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "597939529592078336",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Assassination",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Assassination",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564351707873324",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Combat",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Combat",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564352333086720",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Subtlety",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Subtlety",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564352169508892",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Survival",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Survival",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "1563746629343912049",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Enhancement",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Enhancement",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564379772223489",
+          "roleNames": [
+            "Dps"
+          ]
+        }
+      ],
+      "cName": "Melee",
+      "name": "Melee",
+      "limit": 999,
+      "emoteId": "734439523328720913",
+      "type": "primary"
+    },
+    {
+      "specs": [
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Arcane",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Arcane",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564231545389056",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Fire",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Fire",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564231239073802",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Frost",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Frost",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564231469891594",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Affliction",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Affliction",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564406984867861",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Demonology",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Demonology",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564407001513984",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Destruction",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Destruction",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564406682877964",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Beastmastery",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Beastmastery",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "1563746599866335233",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Marksmanship",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Marksmanship",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "1563746687288082544",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Balance",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Balance",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564171994529798",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Shadow",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Shadow",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564323291725825",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Smite",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Smite",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "887257034066653184",
+          "roleNames": [
+            "Dps"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592440132129521664"
+          ],
+          "cName": "Elemental",
+          "roles": [
+            {
+              "cName": "Dps",
+              "name": "Dps",
+              "emoteId": "592440132129521664"
+            }
+          ],
+          "name": "Elemental",
+          "roleName": "Dps",
+          "roleEmoteId": "592440132129521664",
+          "limit": 999,
+          "emoteId": "637564379595931649",
+          "roleNames": [
+            "Dps"
+          ]
+        }
+      ],
+      "cName": "Ranged",
+      "name": "Ranged",
+      "limit": 999,
+      "emoteId": "592446395596931072",
+      "type": "primary"
+    },
+    {
+      "specs": [
+        {
+          "roleEmoteIds": [
+            "592438128057253898"
+          ],
+          "cName": "Discipline",
+          "roles": [
+            {
+              "cName": "Healers",
+              "name": "Healers",
+              "emoteId": "592438128057253898"
+            }
+          ],
+          "name": "Discipline",
+          "roleName": "Healers",
+          "roleEmoteId": "592438128057253898",
+          "limit": 999,
+          "emoteId": "1563746785044988016",
+          "roleNames": [
+            "Healers"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592438128057253898"
+          ],
+          "cName": "Holy",
+          "roles": [
+            {
+              "cName": "Healers",
+              "name": "Healers",
+              "emoteId": "592438128057253898"
+            }
+          ],
+          "name": "Holy",
+          "roleName": "Healers",
+          "roleEmoteId": "592438128057253898",
+          "limit": 999,
+          "emoteId": "637564323530539019",
+          "roleNames": [
+            "Healers"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592438128057253898"
+          ],
+          "cName": "Holy1",
+          "roles": [
+            {
+              "cName": "Healers",
+              "name": "Healers",
+              "emoteId": "592438128057253898"
+            }
+          ],
+          "name": "Holy1",
+          "roleName": "Healers",
+          "roleEmoteId": "592438128057253898",
+          "limit": 999,
+          "emoteId": "637564297622454272",
+          "roleNames": [
+            "Healers"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592438128057253898"
+          ],
+          "cName": "Restoration",
+          "roles": [
+            {
+              "cName": "Healers",
+              "name": "Healers",
+              "emoteId": "592438128057253898"
+            }
+          ],
+          "name": "Restoration",
+          "roleName": "Healers",
+          "roleEmoteId": "592438128057253898",
+          "limit": 999,
+          "emoteId": "637564172007112723",
+          "roleNames": [
+            "Healers"
+          ]
+        },
+        {
+          "roleEmoteIds": [
+            "592438128057253898"
+          ],
+          "cName": "Restoration1",
+          "roles": [
+            {
+              "cName": "Healers",
+              "name": "Healers",
+              "emoteId": "592438128057253898"
+            }
+          ],
+          "name": "Restoration1",
+          "roleName": "Healers",
+          "roleEmoteId": "592438128057253898",
+          "limit": 999,
+          "emoteId": "637564379847458846",
+          "roleNames": [
+            "Healers"
+          ]
+        }
+      ],
+      "cName": "Healer",
+      "name": "Healer",
+      "limit": 999,
+      "emoteId": "898011741735235645",
+      "type": "primary"
+    },
+    {
+      "specs": [],
+      "cName": "Late",
+      "name": "Late",
+      "limit": 999,
+      "emoteId": "1551909947820998698",
+      "type": "default",
+      "effectiveName": "Late"
+    },
+    {
+      "specs": [],
+      "cName": "Bench",
+      "name": "Bench",
+      "limit": 999,
+      "emoteId": "1551909915155767378",
+      "type": "default",
+      "effectiveName": "Bench"
+    },
+    {
+      "specs": [],
+      "cName": "Tentative",
+      "name": "Tentative",
+      "limit": 999,
+      "emoteId": "1551909992901378171",
+      "type": "default",
+      "effectiveName": "Tentative"
+    },
+    {
+      "specs": [],
+      "cName": "Absence",
+      "name": "Absence",
+      "limit": 999,
+      "emoteId": "1551910028926124052",
+      "type": "default",
+      "effectiveName": "Absence"
+    }
+  ],
+  "roles": [
+    {
+      "cName": "Dps",
+      "name": "Dps",
+      "limit": 999,
+      "emoteId": "592440132129521664"
+    }
+  ],
+  "description": "10-man Barrow Deeps – Late Track – Night 1",
+  "channelType": "text",
+  "title": "Barrow Deeps – Late Track – Night 1",
+  "templateId": "wowforever",
+  "serverId": "1546722241725726791",
+  "leaderId": "591080520859910157",
+  "lastUpdated": 1796704477,
+  "displayTitle": "Barrow Deeps – Late Track – Night 1",
+  "closingTime": 1796868000,
+  "advancedSettings": {
+    "temp_voicechannel": "false",
+    "twelve_format": false,
+    "limit_per_user": 1,
+    "tentative_emote": "1551909992901378171",
+    "event_type": "interaction",
+    "deletion": "false",
+    "mention_mode": false,
+    "text_2": "default",
+    "bench_overflow": true,
+    "disable_reason": false,
+    "text_1": "default",
+    "temp_time": 24,
+    "show_classes": false,
+    "time2_emote": "593930235658108939",
+    "preserve_order": "false",
+    "tp_deletion": "1",
+    "leader_emote": "1546282731271491706",
+    "hide_comp": false,
+    "mentions": "none",
+    "show_info": true,
+    "late_emote": "1551909947820998698",
+    "header_image": "default",
+    "lower_limit": 0,
+    "opt_out": "none",
+    "info_variant": "short",
+    "pin_message": false,
+    "create_thread": "false",
+    "vacuum": false,
+    "poll_add_req": "none",
+    "deadline": "0",
+    "unregister_emote": "579506704518217739",
+    "horizontal_mode": false,
+    "show_countdown": true,
+    "dkp_include": "signed",
+    "date2_emote": "593930359985405983",
+    "reminder": "false",
+    "specs_per_signup": 1,
+    "font_style": "3",
+    "temp_role": "false",
+    "allowed_roles": "none",
+    "queue_bench": false,
+    "lockout": "none",
+    "dkp_amount": 0,
+    "specreset_emote": "761163891144130560",
+    "12h_format": false,
+    "disable_archiving": false,
+    "absence_emote": "1551910028926124052",
+    "notes_enabled": true,
+    "date1_emote": "1124529967611523272",
+    "apply_unregister": false,
+    "show_content": true,
+    "countdown2_emote": "858794526176444467",
+    "poll_order": "sorted",
+    "limit": 9999,
+    "tp_win_min": 1,
+    "signups1_emote": "1124529971428339752",
+    "show_emotes": true,
+    "show_extra_specs": true,
+    "banned_roles": "none",
+    "image": "none",
+    "thumbnail": "none",
+    "show_footer": true,
+    "apply_specreset": true,
+    "allow_duplicate": false,
+    "forum_tags": "Event",
+    "alt_names": false,
+    "tp_profile": "none",
+    "show_title": true,
+    "create_discordevent": true,
+    "show_counter": true,
+    "show_banned": false,
+    "thread_logging": false,
+    "bench_emote": "1551909915155767378",
+    "color": "none",
+    "use_nicknames": true,
+    "show_on_overview": true,
+    "voice_channel": "none",
+    "duration": 180,
+    "spec_saving": true,
+    "time1_emote": "1124529972883767398",
+    "defaults_pre_req": true,
+    "poll_add": false,
+    "mention_leader": false,
+    "bold_all": true,
+    "custom": "none",
+    "open_layout": "signups",
+    "show_leader": true,
+    "signups2_emote": "593930418932285440",
+    "dkp_delay": "24",
+    "show_roles": true,
+    "date_variant": "local",
+    "response": "none",
+    "embed_profile": "false",
+    "lock_at_limit": true,
+    "countdown1_emote": "1124530049329139772",
+    "show_numbering": true,
+    "show_allowed": false,
+    "delete_thread": false,
+    "tr_include": "signed",
+    "attendance": "true"
+  },
+  "startTime": 1796868000,
+  "id": "1579160851733024769",
+  "channelId": "1578166889358823506",
+  "creator": {
+    "name": "Gajj",
+    "id": "583356296883863599"
+  },
+  "coLeaders": [],
+  "leaderName": "Stroodle <Echoes of Time>",
+  "channelName": "raid-signups",
+  "time": "21:00",
+  "endTime": 1796878800,
+  "announcements": []
+}

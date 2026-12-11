@@ -84,12 +84,6 @@ h1 {
   border-radius: 8px;
 }
 
-a.nav {
-  color: var(--gold);
-  text-decoration: none;
-  padding: 8px 4px;
-}
-
 .ghost:hover,
 .nights button:hover {
   background: var(--panel-2);
